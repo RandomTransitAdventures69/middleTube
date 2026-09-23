@@ -187,9 +187,7 @@ MiddleTube™ is provided as-is.
 
 You are responsible for the media you store, serve, and access through your own installation.
 
-nah fuh that if buying isnt owning piracy isnt stealing
----
-
-# cant you tell i used cheatGPT on this?
+nah fuck that if buying isnt owning piracy isnt owning
 
 **MiddleTube™ — Local video. No corporate cloud bullshit.**
+# cant you tell i used chatgpt and claude?
